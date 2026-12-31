@@ -1,0 +1,58 @@
+export const TRACKS = [
+  {
+    id: 'track-1',
+    title: '[Judul Lagu 1]',
+    artist: '[Artis]',
+    duration: '03:20',
+    src: './audio/track-01.mp3',
+    mood: 'Warm Music Box',
+    notes: [
+      349.23, 440.0, 523.25, 659.25,
+      587.33, 523.25, 440.0, 392.0,
+      329.63, 440.0, 523.25, 659.25,
+      523.25, 440.0, 349.23, 392.0,
+    ],
+  },
+  {
+    id: 'track-2',
+    title: '[Judul Lagu 2]',
+    artist: '[Artis]',
+    duration: '03:45',
+    src: './audio/track-02.mp3',
+    mood: 'Evening Piano',
+    notes: [
+      261.63, 329.63, 392.0, 493.88,
+      440.0, 392.0, 329.63, 293.66,
+      349.23, 440.0, 523.25, 493.88,
+      392.0, 329.63, 293.66, 329.63,
+    ],
+  },
+  {
+    id: 'track-3',
+    title: '[Judul Lagu 3]',
+    artist: '[Artis]',
+    duration: '02:58',
+    src: './audio/track-03.mp3',
+    mood: 'Linen Waltz',
+    notes: [
+      392.0, 493.88, 587.33, 659.25,
+      587.33, 493.88, 329.63, 440.0,
+      523.25, 587.33, 523.25, 440.0,
+      293.66, 369.99, 440.0, 493.88,
+    ],
+  },
+  {
+    id: 'track-4',
+    title: '[Judul Lagu 4]',
+    artist: '[Artis]',
+    duration: '04:05',
+    src: './audio/track-04.mp3',
+    mood: 'Starlight Lullaby',
+    notes: [
+      311.13, 392.0, 466.16, 587.33,
+      523.25, 466.16, 392.0, 349.23,
+      261.63, 349.23, 466.16, 523.25,
+      466.16, 392.0, 349.23, 311.13,
+    ],
+  },
+]
